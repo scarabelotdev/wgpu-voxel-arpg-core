@@ -1,0 +1,9 @@
+[package]
+name = "world_sim"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+glam.workspace = true
+ron.workspace = true
+serde.workspace = true

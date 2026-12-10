@@ -1,0 +1,10 @@
+[package]
+name = "net_proto"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+lz4_flex.workspace = true
+ron.workspace = true
+serde.workspace = true
+world_sim = { path = "../world_sim" }

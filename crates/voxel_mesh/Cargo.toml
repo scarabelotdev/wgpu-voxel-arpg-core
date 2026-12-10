@@ -1,0 +1,9 @@
+[package]
+name = "voxel_mesh"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+bytemuck.workspace = true
+glam.workspace = true
+world_sim = { path = "../world_sim" }

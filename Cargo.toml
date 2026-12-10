@@ -1,0 +1,37 @@
+﻿[workspace]
+resolver = "2"
+members = [
+    "crates/world_sim",
+    "crates/voxel_mesh",
+    "crates/net_proto",
+    "crates/client_render",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+authors = ["scarabelotdev"]
+
+[workspace.dependencies]
+bytemuck = { version = "1.22", features = ["derive"] }
+cpal = "0.15"
+crossbeam-channel = "0.5"
+glam = "0.29"
+lz4_flex = "0.11"
+pollster = "0.4"
+ron = "0.8"
+serde = { version = "1.0", features = ["derive"] }
+wgpu = "24"
+winit = "0.30"
+
+[profile.dev]
+opt-level = 1
+
+[profile.dev.package."*"]
+opt-level = 2
+
+[profile.release]
+opt-level = 3
+lto = false
+codegen-units = 4
+strip = "symbols"
